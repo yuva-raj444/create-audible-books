@@ -37,6 +37,5 @@ The generated file is saved as `generated_audio.mp3` in the current directory.
 ## Notes
 - Voice list is loaded on startup from the Edge TTS API.
 - Large text is normalized to remove extra whitespace before synthesis.
-
-## License
-Add a license file if you want to specify usage terms.
+- can reach rate limit if try to process large amount of words in a single go
+- try process chapter bt chapter or page by page
