@@ -1,6 +1,6 @@
 # Create Audible Books
 
-A desktop GUI tool that turns pasted Tamil or English text into an MP3 using Microsoft Edge TTS voices.
+A desktop GUI tool that turns pasted English or any language text into an MP3 using Microsoft Edge TTS voices.
 
 ## Features
 - CustomTkinter-based UI for easy text input.
@@ -27,7 +27,7 @@ python book.py
 ```
 
 Steps:
-1. Paste Tamil or English text into the input box.
+1. Paste text into the input box.
 2. Select a voice from the dropdown.
 3. Adjust the speech speed if needed.
 4. Click **Save as MP3**.
